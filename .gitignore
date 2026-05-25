@@ -1,0 +1,71 @@
+# ═══ AGNI NETRA — Git Ignore ═══
+# Secrets & credentials
+.env
+.env.local
+.env.production
+serviceAccountKey.json
+
+# Dependencies
+node_modules/
+nexus-mcp/node_modules/
+nexus-mcp/dashboard-react/node_modules/
+
+# Build outputs
+dist/
+nexus-mcp/dist/
+nexus-mcp/dashboard-react/dist/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Generated outputs
+nexus-mcp/generated_documents/
+nexus-mcp/temp_telegram/
+nexus-mcp/scratch/
+nexus-mcp/dashboard/
+nexus-mcp/legal_corpus/
+
+# ChromaDB / Vector store
+nexus-mcp/chroma_db/
+
+# Graphify large files
+graphify-out/
+nexus-mcp/graphify-out/
+
+# Agent internals (hidden)
+nexus-mcp/.agents/
+
+# ═══ CORE LOGIC — NOT SHARED (75% rule) ═══
+# Main server (full pipeline orchestration)
+nexus-mcp/server.ts
+
+# Agent orchestration & pipeline internals
+nexus-mcp/lib/orchestrator.ts
+nexus-mcp/lib/consequenceEngine.ts
+nexus-mcp/lib/securityShield.ts
+nexus-mcp/lib/sessionStore.ts
+
+# PDF generator (premium report layout)
+nexus-mcp/lib/pdf_generator.py
+
+# Telegram bot full implementation
+nexus-mcp/telegram_bot.py
+
+# Seed data & agent definitions
+nexus-mcp/lib/sentinelSeedData.ts
+nexus-mcp/agents/
+
+# Composio tool integrations
+nexus-mcp/lib/composioTools.ts
+
+# Lock files
+package-lock.json
+nexus-mcp/package-lock.json
+nexus-mcp/dashboard-react/package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
